@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.0.2",
-  "size": 158510434,
-  "sha256": "98462c4bb797d0227310e1e53db014230aa2cf14d2bb31827acb34f52a3e9b18",
-  "notes": "Ahora también detecta Opera GX, Opera, Vivaldi y Firefox, no solo Chrome y Edge.",
-  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.2/Coreus-Dercko-Token-1.0.2.zip"
+  "version": "1.0.3",
+  "size": 158511561,
+  "sha256": "2d3652d7bd557efae02a95dff0e3aa4b2695dc3cf01a4a936a97b4871082cb7b",
+  "notes": "Ahora también saca el token de la app de escritorio de Discord (la sesión que no se cae al cerrarse la del navegador).",
+  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.3/Coreus-Dercko-Token-1.0.3.zip"
  }
 }
