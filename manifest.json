@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.0.5",
-  "size": 158515091,
-  "sha256": "68660ae941e0892d7e3bb52fe0a4c653a8007e2b3cdf81235322c938f20b3b3a",
-  "notes": "Nuevo: exportar la cookie de YouTube/Google (Opera GX, Opera, Firefox) a archivo y portapapeles en formato Cookie-Editor.",
-  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.5/Coreus-Dercko-Token-1.0.5.zip"
+  "version": "1.0.6",
+  "size": 158517159,
+  "sha256": "ece3b6da8cd8b9cf858f7da04e4366d8235bbc3e9042694c6c0cf9a8ee876e63",
+  "notes": "Interfaz por secciones (Discord/YouTube/Instagram), botón Copiar todos los tokens, y exportar cookie de Instagram.",
+  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.6/Coreus-Dercko-Token-1.0.6.zip"
  }
 }
