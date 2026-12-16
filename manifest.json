@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.0.1",
-  "size": 158509012,
-  "sha256": "f9fcf2712c699f8f9ba33cd06ec279a726c0cf0d7253a1fb306e5b2f33f76359",
-  "notes": "Arreglado: la pantalla de actualización ya no se queda pegada. Ahora copia cualquier token de Discord guardado en el navegador.",
-  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.1/Coreus-Dercko-Token-1.0.1.zip"
+  "version": "1.0.2",
+  "size": 158510434,
+  "sha256": "98462c4bb797d0227310e1e53db014230aa2cf14d2bb31827acb34f52a3e9b18",
+  "notes": "Ahora también detecta Opera GX, Opera, Vivaldi y Firefox, no solo Chrome y Edge.",
+  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.2/Coreus-Dercko-Token-1.0.2.zip"
  }
 }
