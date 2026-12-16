@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.0.0",
-  "size": 158508849,
-  "sha256": "f0bbcae933fa0385ae3e94882e0f96754e1781ef27f23b21a0d1594d8ca769c6",
-  "notes": "Primera versión: copia al instante el token de tu cuenta de Discord (botón, atajo global y bandeja) para pegarlo en Coreus Chat.",
-  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.0/Coreus-Dercko-Token-1.0.0.zip"
+  "version": "1.0.1",
+  "size": 158509012,
+  "sha256": "f9fcf2712c699f8f9ba33cd06ec279a726c0cf0d7253a1fb306e5b2f33f76359",
+  "notes": "Arreglado: la pantalla de actualización ya no se queda pegada. Ahora copia cualquier token de Discord guardado en el navegador.",
+  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.1/Coreus-Dercko-Token-1.0.1.zip"
  }
 }
