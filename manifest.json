@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.0.4",
-  "size": 158512623,
-  "sha256": "c086f65ad80cbe5e1141ff3edbd118f76293faa5c2049cc64b22cc3cf319a22d",
-  "notes": "Ahora detecta los navegadores estén en el disco o carpeta que estén (lee los que tengas abiertos), pensado para servidores con muchas instancias de Chrome.",
-  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.4/Coreus-Dercko-Token-1.0.4.zip"
+  "version": "1.0.5",
+  "size": 158515091,
+  "sha256": "68660ae941e0892d7e3bb52fe0a4c653a8007e2b3cdf81235322c938f20b3b3a",
+  "notes": "Nuevo: exportar la cookie de YouTube/Google (Opera GX, Opera, Firefox) a archivo y portapapeles en formato Cookie-Editor.",
+  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.5/Coreus-Dercko-Token-1.0.5.zip"
  }
 }
