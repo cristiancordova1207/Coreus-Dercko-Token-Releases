@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.0.11",
-  "size": 158521834,
-  "sha256": "15e372c7e883335f315d2633610dd82cd38624d56512c75a8b0da088896ca57c",
-  "notes": "La ruta de destino admite variables de Windows (%USERNAME%, %APPDATA%...) para que valga en cualquier perfil; por defecto %APPDATA%\\Coreus Dercko Token\\tkns.",
-  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.11/Coreus-Dercko-Token-1.0.11.zip"
+  "version": "1.0.12",
+  "size": 158521922,
+  "sha256": "ee2f091df4a85caf699d4b4571961097e8a70bcd56d92763f70582866f7ff9cc",
+  "notes": "Carpeta fija por defecto (%APPDATA%\\Coreus Dercko Token\\tkns), siempre la misma y sin depender del txt; el txt queda solo como override opcional con variables de Windows.",
+  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.12/Coreus-Dercko-Token-1.0.12.zip"
  }
 }
