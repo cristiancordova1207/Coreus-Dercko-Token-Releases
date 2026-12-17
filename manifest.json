@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.0.6",
-  "size": 158517159,
-  "sha256": "ece3b6da8cd8b9cf858f7da04e4366d8235bbc3e9042694c6c0cf9a8ee876e63",
-  "notes": "Interfaz por secciones (Discord/YouTube/Instagram), botón Copiar todos los tokens, y exportar cookie de Instagram.",
-  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.6/Coreus-Dercko-Token-1.0.6.zip"
+  "version": "1.0.7",
+  "size": 158519862,
+  "sha256": "66f646c037714ff94abc6df2649fad928fe723d134379162e723310e4aa751c8",
+  "notes": "Revalida tokens al reabrir (marca caducados); cookies de la app de Steam, Spotify y launchers de Minecraft; export por cada cuenta/fuente.",
+  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.7/Coreus-Dercko-Token-1.0.7.zip"
  }
 }
