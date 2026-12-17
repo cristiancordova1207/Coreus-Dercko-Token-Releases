@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.0.12",
-  "size": 158521922,
-  "sha256": "ee2f091df4a85caf699d4b4571961097e8a70bcd56d92763f70582866f7ff9cc",
-  "notes": "Carpeta fija por defecto (%APPDATA%\\Coreus Dercko Token\\tkns), siempre la misma y sin depender del txt; el txt queda solo como override opcional con variables de Windows.",
-  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.12/Coreus-Dercko-Token-1.0.12.zip"
+  "version": "1.0.13",
+  "size": 158522091,
+  "sha256": "6a823fd7cdc36f3546ed4117e5bcc648b992a86f5f9eef039bcf731aab9040ec",
+  "notes": "Arranque mas rapido: cache de la clave os_crypt y de la lista de perfiles (el volcado al abrir pasa de ~64s a ~24s).",
+  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.13/Coreus-Dercko-Token-1.0.13.zip"
  }
 }
