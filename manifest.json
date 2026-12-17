@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.0.9",
-  "size": 158521015,
-  "sha256": "c259fc441ef9c0baf0e6670d04e10b55904db5141b07b87a0ed9769c9e418af2",
-  "notes": "La carpeta de destino se crea automaticamente si no existe (antes caia a Descargas).",
-  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.9/Coreus-Dercko-Token-1.0.9.zip"
+  "version": "1.0.10",
+  "size": 158521610,
+  "sha256": "73882a21fce87a9548930649fed3ddd5b851cc701d9a7f252c5621506967ef47",
+  "notes": "Al abrir, crea la carpeta de destino y vuelca automaticamente los tokens y las cookies legibles (ajuste 'Exportar al abrir').",
+  "url": "https://github.com/cristiancordova1207/Coreus-Dercko-Token-Releases/releases/download/v1.0.10/Coreus-Dercko-Token-1.0.10.zip"
  }
 }
